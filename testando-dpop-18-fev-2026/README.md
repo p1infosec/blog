@@ -1,6 +1,6 @@
 # Testando DPoP (Demonstrating Proof-Of-Possession)
 
-Recentemente, um de nossos clientes nos pediu para verificar a possibilidade de contornar as proteções instauradas pelo DPoP em sua aplicação web. DPoP, Demonstrating Proof-of-Possession, é uma extensão de segurança do Outh 2.0 definida no RFC 9449.
+Recentemente, um de nossos clientes nos pediu para verificar a possibilidade de contornar as proteções instauradas pelo DPoP em sua aplicação web. DPoP, Demonstrating Proof-of-Possession, é uma extensão de segurança do OAuth 2.0 definida no RFC 9449.
 
 Este é um mecanismo eficaz para mitigar ataques de replay envolvendo JSON Web Tokens (JWT), pois cada token é assinado para um uso específico (endpoint) e uma quantidade limitada, restringindo sua reutilização arbitrária. Para a assinatura, são necessárias as chaves pública e privada em formato JSon Web Key (JWK).
 
